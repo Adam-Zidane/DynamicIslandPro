@@ -1,10 +1,9 @@
-Package: com.nekojb.dynamicislandpill
-Name: Dynamic Island Pro (Rootless)
-Description: The most realistic 1:1 Dynamic Island experience for iOS 15. Ultra-smooth animations, authentic pill behavior, advanced unlock styles, music, timer, recording and notification integration. Modern, original, and pixel-perfect.
-Depends: ldid, mobilesubstrate, preferenceloader, firmware (>= 14.0), firmware (<< 16.0)
+Package: com.zidaneadam.dynamicislandpro
+Name: Dynamic Island Pro
+Version: 2.0.0-za
+Architecture: iphoneos-arm64
+Description: Realistic Dynamic Island for iOS 15 (Rootless)
 Maintainer: Zidane Adam
 Author: Zidane Adam
 Section: Tweaks
-Architecture: iphoneos-arm64
-Version: 2.0.0-za
-Installed-Size: 1036
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 16.0)
